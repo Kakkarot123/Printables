@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Crafted Printables Design System - Warm & Professional */
+
+@layer base {
+  :root {
+    /* Base Colors - Warm Neutrals */
+    --background: 35 20% 97%;
+    --foreground: 25 25% 15%;
+
+    /* Cards & Surfaces */
+    --card: 40 15% 95%;
+    --card-foreground: 25 25% 15%;
+
+    --popover: 40 15% 95%;
+    --popover-foreground: 25 25% 15%;
+
+    /* Brand Colors - Warm Earth Tones */
+    --primary: 25 35% 35%;
+    --primary-foreground: 40 20% 95%;
+
+    --secondary: 140 20% 70%;
+    --secondary-foreground: 25 25% 15%;
+
+    /* Accent - Warm Coral */
+    --accent: 12 70% 70%;
+    --accent-foreground: 25 25% 15%;
+
+    /* Supporting Colors */
+    --muted: 35 15% 90%;
+    --muted-foreground: 25 15% 50%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 35 20% 85%;
+    --input: 35 20% 90%;
+    --ring: 25 35% 35%;
+
+    /* Custom Design Tokens */
+    --warm-gradient: linear-gradient(135deg, hsl(25 35% 35%), hsl(12 70% 70%));
+    --paper-texture: radial-gradient(circle at 20% 30%, hsl(35 20% 96%) 0%, hsl(35 15% 94%) 100%);
+    --soft-shadow: 0 4px 20px -4px hsl(25 35% 35% / 0.1);
+    --elegant-shadow: 0 8px 40px -8px hsl(25 35% 35% / 0.15);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    background: var(--paper-texture);
+  }
+}
+
+@layer utilities {
+  .warm-gradient {
+    background: var(--warm-gradient);
+  }
+  
+  .paper-texture {
+    background: var(--paper-texture);
+  }
+  
+  .soft-shadow {
+    box-shadow: var(--soft-shadow);
+  }
+  
+  .elegant-shadow {
+    box-shadow: var(--elegant-shadow);
+  }
+  
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+}
